@@ -40,7 +40,7 @@ var $gameTroop        = null;
 var $gameMap          = null;
 var $gamePlayer       = null;
 var $testEvent        = null;
-$p = false;
+var $p= true;
 
 DataManager._globalId       = 'RPGMV';
 DataManager._lastAccessedId = 1;
