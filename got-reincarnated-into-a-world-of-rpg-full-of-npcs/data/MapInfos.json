@@ -1,0 +1,18 @@
+[
+null,
+{"id":1,"expanded":true,"name":"Lodge","order":5,"parentId":2,"scrollX":1213.5,"scrollY":1185},
+{"id":2,"expanded":true,"name":"Farroad Town","order":4,"parentId":0,"scrollX":1189.5,"scrollY":1359},
+{"id":3,"expanded":true,"name":"Church","order":6,"parentId":2,"scrollX":1213.5,"scrollY":1185},
+{"id":4,"expanded":false,"name":"Bar","order":7,"parentId":2,"scrollX":1213.5,"scrollY":1185},
+{"id":5,"expanded":false,"name":"民家1","order":8,"parentId":2,"scrollX":1213.5,"scrollY":1185},
+{"id":6,"expanded":false,"name":"Weapon shop","order":10,"parentId":2,"scrollX":1213.5,"scrollY":1185},
+{"id":7,"expanded":true,"name":"Tool shop","order":9,"parentId":2,"scrollX":1213.5,"scrollY":1185},
+{"id":8,"expanded":true,"name":"主人公の家","order":11,"parentId":2,"scrollX":1213.5,"scrollY":1185},
+{"id":9,"expanded":true,"name":"ストーリー1","order":1,"parentId":0,"scrollX":1213.5,"scrollY":1185},
+{"id":10,"expanded":true,"name":"Farroad Town","order":12,"parentId":0,"scrollX":1213.5,"scrollY":1185},
+{"id":11,"expanded":false,"name":"Farroad Castle Audience hall","order":13,"parentId":10,"scrollX":1213.5,"scrollY":1185},
+{"id":12,"expanded":true,"name":"魔王島","order":14,"parentId":0,"scrollX":1213.5,"scrollY":1185},
+{"id":13,"expanded":false,"name":"Dark Castle","order":15,"parentId":12,"scrollX":1213.5,"scrollY":1185},
+{"id":14,"expanded":true,"name":"ストーリー2","order":2,"parentId":9,"scrollX":1189.5,"scrollY":1185},
+{"id":15,"expanded":true,"name":"ストーリー3","order":3,"parentId":14,"scrollX":1213.5,"scrollY":1185}
+]
