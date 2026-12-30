@@ -1,0 +1,1324 @@
+[1] RPG Thua Chắc 2
+[2] Ｇ
+[3] Vật lý
+[4] Lửa
+[5] Băng
+[6] Sét
+[7] Nước
+[8] Đất
+[9] Gió
+[10] Ánh sáng
+[11] Bóng tối
+[12] Ma pháp
+[13] Tuyệt kỹ
+[14] Đoản kiếm
+[15] Kiếm
+[16] Chùy xích
+[17] Rìu
+[18] Roi
+[19] Trượng
+[20] Cung
+[21] Nỏ
+[22] Súng
+[23] Móng vuốt
+[24] Găng
+[25] Thương
+[26] Giáp thường
+[27] Giáp ma pháp
+[28] Giáp nhẹ
+[29] Giáp nặng
+[30] Khiên cỡ nhỏ
+[31] Khiên cỡ lớn
+[32] Vũ khí
+[33] Khiên
+[34] Đầu
+[35] Thân
+[36] Trang sức
+[37] Cấp
+[38] Lv
+[39] ＨＰ
+[40] HP
+[41] ＭＰ
+[42] MP
+[43] ＴＰ
+[44] TP
+[45] Điểm kinh nghiệm
+[46] EXP
+[47] Chiến đấu
+[48] Bỏ chạy
+[49] Tấn công
+[50] Phòng thủ
+[51] Vật phẩm
+[52] Kỹ năng
+[53] Trang bị
+[54] Chỉ số
+[55] Sắp xếp
+[56] Lưu
+[57] Thoát game
+[58] Tùy chọn
+[59] Vũ khí
+[60] Giáp
+[61] Vật quan trọng
+[62] Trang bị
+[63] Trang bị mạnh nhất
+[64] Tháo tất cả
+[65] Game mới
+[66] Chơi tiếp
+[67] Về màn hình tiêu đề
+[68] Hủy
+[69] Mua
+[70] Bán
+[71] HP tối đa
+[72] MP tối đa
+[73] Sức tấn công
+[74] Sức phòng thủ
+[75] Sức ma pháp
+[76] Kháng ma pháp
+[77] Nhanh nhẹn
+[78] May mắn
+[79] Tỷ lệ trúng
+[80] Tỷ lệ né
+[81] Luôn chạy nhanh
+[82] Ghi nhớ lệnh
+[83] Giao diện cảm ứng
+[84] Âm lượng BGM
+[85] Âm lượng BGS
+[86] Âm lượng ME
+[87] Âm lượng SE
+[88] Số lượng đang có
+[89] %1 hiện tại
+[90] Đến %1 kế tiếp
+[91] Lưu vào tệp nào?
+[92] Tải tệp nào?
+[93] Tệp
+[94] Tự động lưu
+[95] Bọn %1
+[96] %1 xuất hiện!
+[97] %1 ra đòn trước!
+[98] %1 bị đánh úp!
+[99] %1 đã bỏ chạy!
+[100] Nhưng không thể chạy thoát!
+[101] %1 thắng!
+[102] %1 đã thua trận.
+[103] Nhận được %2 của %1!
+[104] Nhận được %1\G tiền!
+[105] Nhận được %1!
+[106] %1 đã tăng lên %2 %3!
+[107] Đã học được %1!
+[108] %1 đã dùng %2!
+[109] Đòn chí mạng!!
+[110] Đòn thấu tim!!
+[111] %1 chịu %2 sát thương!
+[112] %2 của %1 hồi phục %3!
+[113] %2 của %1 tăng %3!
+[114] %2 của %1 giảm %3!
+[115] %1 bị cướp mất %3 %2!
+[116] %1 không chịu sát thương!
+[117] Trượt! %1 không chịu sát thương!
+[118] Gây %2 sát thương lên %1!
+[119] %2 của %1 hồi phục %3!
+[120] %2 của %1 tăng %3!
+[121] %2 của %1 giảm %3!
+[122] Cướp được %3 %2 của %1!
+[123] Không gây được sát thương lên %1!
+[124] Trượt! Không gây được sát thương lên %1!
+[125] %1 đã né đòn!
+[126] %1 đã vô hiệu hóa ma pháp!
+[127] %1 đã phản lại ma pháp!
+[128] %1 phản đòn!
+[129] %1 đã che chắn cho %2!
+[130] %2 của %1 tăng lên!
+[131] %2 của %1 giảm xuống!
+[132] %2 của %1 đã trở lại bình thường!
+[133] Không có tác dụng với %1!
+[134] Dũng giả
+[135] Kiếm sĩ
+[136] Pháp sư
+[137] Tăng lữ
+[138] Kỵ sĩ
+[139] Võ sĩ
+[140] Ma kiếm sĩ
+[141] Thợ săn
+[142] Đạo tặc
+[143] Tấn công
+[144] %1 tấn công!
+[145] Phòng thủ
+[146] %1 đang phòng vệ.
+[147] -----Dự phòng
+[148] Dưới đây là khung dành cho kỹ năng muốn hiển thị phía trên kỹ năng chiến đấu khi mở menu.
+[149] -----Kẻ địch
+[150] Liên hoàn công
+[151] Tấn công liên tiếp vào một kẻ địch.
+[152] %1 tấn công!
+[153] Đánh 2 lần
+[154] Đánh 2 lần vào một kẻ địch ngẫu nhiên.
+[155] %1 tấn công!
+[156] Đánh 3 lần
+[157] Đánh 3 lần vào một kẻ địch ngẫu nhiên.
+[158] %1 tấn công!
+[159] Bỏ chạy
+[160] Người dùng rời khỏi trận chiến.
+[161] %1 đã chạy trốn.
+[162] Dò xét
+[163] Dò xét tình hình.
+[164] %1 đang dò xét.
+[165] Hút máu
+[166] Hút HP của một kẻ địch.
+[167] %1 tấn công hút máu!
+[168] Thiền định
+[169] Hồi HP cho bản thân.
+[170] %1 đã thiền định!
+[171] Kim tê liệt
+[172] Đâm kim tê liệt vào một kẻ địch, gây tê liệt.
+[173] %1 đã tung %2!
+[174] Húc
+[175] Gây sát thương và làm mất thăng bằng một kẻ địch.
+[176] %1 đã húc!
+[177] Điện kích
+[178] Gây sát thương hệ Sét và làm tê liệt một kẻ địch.
+[179] %1 đã tung %2!
+[180] Chất nhầy
+[181] Bắn chất nhầy lên một kẻ địch, giảm nhanh nhẹn.
+[182] %1 đã phun chất nhầy!
+[183] Độc dịch
+[184] Phun độc dịch vào một kẻ địch, gây ngộ độc.
+[185] %1 đã dùng %2!
+[186] Gầm thét
+[187] Khơi dậy ý chí chiến đấu, cường hóa năng lực bản thân.
+[188] %1 tràn đầy ý chí chiến đấu!
+[189] Điệu nhảy kỳ quái
+[190] Hút MP của một kẻ địch.
+[191] %1 đã nhảy điệu nhảy kỳ quái!
+[192] Ánh mắt tê liệt
+[193] Trừng mắt vào một kẻ địch, gây tê liệt.
+[194] %1 đã tung %2!
+[195] Chói mắt
+[196] Gây mù tối lên một kẻ địch.
+[197] %1 đã tung %2!
+[198] Bụi cát
+[199] Gây mù tối lên toàn bộ kẻ địch.
+[200] %1 đã tung %2!
+[201] Chớp sáng
+[202] Gây mù tối lên toàn bộ kẻ địch.
+[203] %1 đã tung %2!
+[204] Sương kịch độc
+[205] Gây ngộ độc lên toàn bộ kẻ địch.
+[206] %1 đã tung %2!
+[207] Bài hát ru
+[208] Gây ngủ lên toàn bộ kẻ địch.
+[209] %1 đã hát bài hát ru!
+[210] Bài hát mê hoặc
+[211] Mê hoặc toàn bộ kẻ địch.
+[212] %1 đã hát bài hát mê hoặc!
+[213] Bài hát im lặng
+[214] Phong ấn ma pháp của toàn bộ kẻ địch.
+[215] %1 đã hát bài hát im lặng!
+[216] Siêu âm
+[217] Gây hỗn loạn lên toàn bộ kẻ địch.
+[218] %1 đã tung %2!
+[219] Ném đá
+[220] Gây sát thương hệ Đất lên toàn bộ kẻ địch.
+[221] %1 đã tung %2!
+[222] Lưỡi hái gió
+[223] Gây sát thương hệ Gió lên toàn bộ kẻ địch.
+[224] %1 đã tung %2!
+[225] Hơi thở lửa
+[226] Gây sát thương hệ Lửa lên toàn bộ kẻ địch.
+[227] %1 đã tung %2!
+[228] Hơi thở băng
+[229] Gây sát thương hệ Băng lên toàn bộ kẻ địch.
+[230] %1 đã tung %2!
+[231] Động đất
+[232] Gây sát thương hệ Đất lên toàn bộ kẻ địch.
+[233] %1 đã gây động đất!
+[234] Sóng thần
+[235] Gây sát thương hệ Nước lên toàn bộ kẻ địch.
+[236] %1 đã gây sóng thần!
+[237] Cào
+[238] Gây sát thương lên một kẻ địch.
+[239] %1 tấn công!
+[240] -----Ma pháp cơ bản
+[241] Hồi máu I
+[242] Hồi HP cho một đồng minh.
+[243] %1 đã niệm %2!
+[244] Hồi máu II
+[245] Hồi HP cho một đồng minh.
+[246] %1 đã niệm %2!
+[247] Hồi máu III
+[248] Hồi HP cho một đồng minh.
+[249] %1 đã niệm %2!
+[250] Hồi phục I
+[251] Hồi HP cho toàn bộ đồng minh.
+[252] %1 đã niệm %2!
+[253] Hồi phục II
+[254] Hồi HP cho toàn bộ đồng minh.
+[255] %1 đã niệm %2!
+[256] Hồi phục III
+[257] Hồi HP cho toàn bộ đồng minh.
+[258] %1 đã niệm %2!
+[259] Chữa trị I
+[260] Chữa ngộ độc, tê liệt, ngủ cho một đồng minh.
+[261] %1 đã niệm %2!
+[262] Chữa trị II
+[263] Chữa mọi trạng thái bất thường trừ bại chiến cho một đồng minh.
+[264] %1 đã niệm %2!
+[265] Chữa trị III
+[266] Chữa mọi trạng thái bất thường trừ bại chiến cho toàn bộ đồng minh.
+[267] %1 đã niệm %2!
+[268] Hồi sinh I
+[269] Hồi sinh một đồng minh đã bại chiến.
+[270] %1 đã niệm %2!
+[271] Hồi sinh II
+[272] Hồi sinh một đồng minh đã bại chiến và hồi phục lượng lớn HP.
+[273] %1 đã niệm %2!
+[274] Độc
+[275] Gây ngộ độc lên toàn bộ kẻ địch.
+[276] %1 đã niệm %2!
+[277] Mù tối
+[278] Gây mù tối lên toàn bộ kẻ địch.
+[279] %1 đã niệm %2!
+[280] Hỗn loạn
+[281] Gây hỗn loạn lên toàn bộ kẻ địch.
+[282] %1 đã niệm %2!
+[283] Câm lặng
+[284] Phong ấn ma pháp của toàn bộ kẻ địch.
+[285] %1 đã niệm %2!
+[286] Giấc ngủ
+[287] Gây ngủ lên toàn bộ kẻ địch.
+[288] %1 đã niệm %2!
+[289] Tê liệt
+[290] Gây tê liệt lên toàn bộ kẻ địch.
+[291] %1 đã niệm %2!
+[292] Cường hóa vũ khí
+[293] Tăng sức tấn công của một đồng minh.⤦Có thể chồng tối đa 2 lần.
+[294] %1 đã niệm %2!
+[295] Nguyền rủa vũ khí
+[296] Giảm sức tấn công của toàn bộ kẻ địch.⤦Có thể chồng tối đa 2 lần.
+[297] %1 đã niệm %2!
+[298] Cường hóa giáp
+[299] Tăng sức phòng thủ của một đồng minh.⤦Có thể chồng tối đa 2 lần.
+[300] %1 đã niệm %2!
+[301] Nguyền rủa giáp
+[302] Giảm sức phòng thủ của toàn bộ kẻ địch.⤦Có thể chồng tối đa 2 lần.
+[303] %1 đã niệm %2!
+[304] Cường hóa tinh thần
+[305] Tăng sức ma pháp của một đồng minh.⤦Có thể chồng tối đa 2 lần.
+[306] %1 đã niệm %2!
+[307] Nguyền rủa tinh thần
+[308] Giảm sức ma pháp của toàn bộ kẻ địch.⤦Có thể chồng tối đa 2 lần.
+[309] %1 đã niệm %2!
+[310] Cường hóa thần thánh
+[311] Tăng kháng ma pháp của một đồng minh.⤦Có thể chồng tối đa 2 lần.
+[312] %1 đã niệm %2!
+[313] Nguyền rủa thần thánh
+[314] Giảm kháng ma pháp của toàn bộ kẻ địch.⤦Có thể chồng tối đa 2 lần.
+[315] %1 đã niệm %2!
+[316] Tăng tốc
+[317] Tăng nhanh nhẹn của một đồng minh.⤦Có thể chồng tối đa 2 lần.
+[318] %1 đã niệm %2!
+[319] Giảm tốc
+[320] Giảm nhanh nhẹn của toàn bộ kẻ địch.⤦Có thể chồng tối đa 2 lần.
+[321] %1 đã niệm %2!
+[322] Hút sinh lực
+[323] Hút HP của một kẻ địch.
+[324] %1 đã niệm %2!
+[325] Hút ma lực
+[326] Hút MP của một kẻ địch.
+[327] %1 đã niệm %2!
+[328] Hỏa cầu I
+[329] Gây sát thương hệ Lửa lên một kẻ địch.
+[330] %1 đã niệm %2!
+[331] Hỏa cầu II
+[332] Gây sát thương hệ Lửa lên một kẻ địch.
+[333] %1 đã niệm %2!
+[334] Hỏa cầu III
+[335] Gây sát thương hệ Lửa lên một kẻ địch.
+[336] %1 đã niệm %2!
+[337] Hỏa diễm I
+[338] Gây sát thương hệ Lửa lên toàn bộ kẻ địch.
+[339] %1 đã niệm %2!
+[340] Hỏa diễm II
+[341] Gây sát thương hệ Lửa lên toàn bộ kẻ địch.
+[342] %1 đã niệm %2!
+[343] Hỏa diễm III
+[344] Gây sát thương hệ Lửa lên toàn bộ kẻ địch.
+[345] %1 đã niệm %2!
+[346] Băng giá I
+[347] Gây sát thương hệ Băng lên một kẻ địch.
+[348] %1 đã niệm %2!
+[349] Băng giá II
+[350] Gây sát thương hệ Băng lên một kẻ địch.
+[351] %1 đã niệm %2!
+[352] Băng giá III
+[353] Gây sát thương hệ Băng lên một kẻ địch.
+[354] %1 đã niệm %2!
+[355] Bão tuyết I
+[356] Gây sát thương hệ Băng lên toàn bộ kẻ địch.
+[357] %1 đã niệm %2!
+[358] Bão tuyết II
+[359] Gây sát thương hệ Băng lên toàn bộ kẻ địch.
+[360] %1 đã niệm %2!
+[361] Bão tuyết III
+[362] Gây sát thương hệ Băng lên toàn bộ kẻ địch.
+[363] %1 đã niệm %2!
+[364] Lôi đình I
+[365] Gây sát thương hệ Sét lên một kẻ địch.
+[366] %1 đã niệm %2!
+[367] Lôi đình II
+[368] Gây sát thương hệ Sét lên một kẻ địch.
+[369] %1 đã niệm %2!
+[370] Lôi đình III
+[371] Gây sát thương hệ Sét lên một kẻ địch.
+[372] %1 đã niệm %2!
+[373] Điện xẹt I
+[374] Gây sát thương hệ Sét lên toàn bộ kẻ địch.
+[375] %1 đã niệm %2!
+[376] Điện xẹt II
+[377] Gây sát thương hệ Sét lên toàn bộ kẻ địch.
+[378] %1 đã niệm %2!
+[379] Điện xẹt III
+[380] Gây sát thương hệ Sét lên toàn bộ kẻ địch.
+[381] %1 đã niệm %2!
+[382] Thủy đạn I
+[383] Gây sát thương hệ Nước lên một kẻ địch.
+[384] %1 đã niệm %2!
+[385] Thủy đạn II
+[386] Gây sát thương hệ Nước lên một kẻ địch.
+[387] %1 đã niệm %2!
+[388] Thủy triều I
+[389] Gây sát thương hệ Nước lên toàn bộ kẻ địch.
+[390] %1 đã niệm %2!
+[391] Thủy triều II
+[392] Gây sát thương hệ Nước lên toàn bộ kẻ địch.
+[393] %1 đã niệm %2!
+[394] Thạch đạn I
+[395] Gây sát thương hệ Đất lên một kẻ địch.
+[396] %1 đã niệm %2!
+[397] Thạch đạn II
+[398] Gây sát thương hệ Đất lên một kẻ địch.
+[399] %1 đã niệm %2!
+[400] Địa chấn I
+[401] Gây sát thương hệ Đất lên toàn bộ kẻ địch.
+[402] %1 đã niệm %2!
+[403] Địa chấn II
+[404] Gây sát thương hệ Đất lên toàn bộ kẻ địch.
+[405] %1 đã niệm %2!
+[406] Phong nhận I
+[407] Gây sát thương hệ Gió lên một kẻ địch.
+[408] %1 đã niệm %2!
+[409] Phong nhận II
+[410] Gây sát thương hệ Gió lên một kẻ địch.
+[411] %1 đã niệm %2!
+[412] Lốc xoáy I
+[413] Gây sát thương hệ Gió lên toàn bộ kẻ địch.
+[414] %1 đã niệm %2!
+[415] Lốc xoáy II
+[416] Gây sát thương hệ Gió lên toàn bộ kẻ địch.
+[417] %1 đã niệm %2!
+[418] Thánh quang I
+[419] Gây sát thương hệ Ánh sáng lên một kẻ địch.
+[420] %1 đã niệm %2!
+[421] Thánh quang II
+[422] Gây sát thương hệ Ánh sáng lên một kẻ địch.
+[423] %1 đã niệm %2!
+[424] Ánh sao I
+[425] Gây sát thương hệ Ánh sáng lên toàn bộ kẻ địch.
+[426] %1 đã niệm %2!
+[427] Ánh sao II
+[428] Gây sát thương hệ Ánh sáng lên toàn bộ kẻ địch.
+[429] %1 đã niệm %2!
+[430] Bóng ma I
+[431] Gây sát thương hệ Bóng tối lên một kẻ địch.
+[432] %1 đã niệm %2!
+[433] Bóng ma II
+[434] Gây sát thương hệ Bóng tối lên một kẻ địch.
+[435] %1 đã niệm %2!
+[436] Hắc ám I
+[437] Gây sát thương hệ Bóng tối lên toàn bộ kẻ địch.
+[438] %1 đã niệm %2!
+[439] Hắc ám II
+[440] Gây sát thương hệ Bóng tối lên toàn bộ kẻ địch.
+[441] %1 đã niệm %2!
+[442] Bạo kích I
+[443] Gây sát thương xuyên phòng thủ lên một kẻ địch.
+[444] %1 đã niệm %2!
+[445] Bạo kích II
+[446] Gây sát thương xuyên phòng thủ lên một kẻ địch.
+[447] %1 đã niệm %2!
+[448] Hạt nhân I
+[449] Gây sát thương xuyên phòng thủ lên toàn bộ kẻ địch.
+[450] %1 đã niệm %2!
+[451] Hạt nhân II
+[452] Gây sát thương xuyên phòng thủ lên toàn bộ kẻ địch.
+[453] %1 đã niệm %2!
+[454] Đầu hàng
+[455] -----Kỹ năng hệ kiếm sĩ
+[456] Cường kích
+[457] Thực hiện đòn tấn công mạnh vào một kẻ địch.
+[458] %1 đã tung %2!
+[459] Quét ngang
+[460] Tấn công toàn bộ kẻ địch.
+[461] %1 đã quét ngang!
+[462] Liên hoàn công
+[463] Đánh 2 lần vào một kẻ địch.
+[464] %1 liên hoàn công!
+[465] Khí thế
+[466] Khơi dậy ý chí chiến đấu của bản thân, tăng sức tấn công.⤦Có thể chồng tối đa 2 lần.
+[467] %1 đã dùng %2!
+[468] Sơ cứu
+[469] Hồi HP cho một đồng minh.
+[470] %1 đã %2!
+[471] Thế thủ thiếu nữ
+[472] Thực hiện đòn tấn công cực mạnh vào một kẻ địch.
+[473] %1 đã tung %2!
+[474] Xoay chém
+[475] Thực hiện đòn mạnh vào toàn bộ kẻ địch.
+[476] %1 đã quét ngang!
+[477] -----Kỹ năng hệ tăng lữ / pháp sư
+[478] Kết giới ma pháp
+[479] Tăng sức phòng thủ và kháng ma pháp cho toàn bộ đồng minh.⤦Có thể chồng tối đa 2 lần.
+[480] %1 đã dâng lời cầu nguyện!
+[481] Cường hóa chú thuật
+[482] Trong 5 lượt, tăng mạnh sức ma pháp của bản thân.
+[483] %1 đã niệm %2!
+[484] Cổ vũ
+[485] Khơi dậy ý chí chiến đấu của toàn bộ đồng minh, tăng sức tấn công.⤦Có thể chồng tối đa 2 lần.
+[486] %1 đã cổ vũ!
+[487] Vẫn thạch
+[488] Gây sát thương xuyên phòng thủ lên toàn bộ kẻ địch.
+[489] %1 đã niệm %2!
+[490] Vũ khí lửa
+[491] Trong 5 lượt, phù phép thuộc tính Lửa.
+[492] %1 đã niệm %2!
+[493] Vũ khí băng
+[494] Trong 5 lượt, phù phép thuộc tính Băng.
+[495] %1 đã niệm %2!
+[496] Vũ khí sét
+[497] Trong 5 lượt, phù phép thuộc tính Sét.
+[498] %1 đã niệm %2!
+[499] Gương ma pháp
+[500] Trong 5 lượt, phản lại ma pháp tấn công nhắm vào bản thân.
+[501] %1 đã niệm %2!
+[502] -----Kỹ năng hệ kỵ sĩ
+[503] Che chắn
+[504] Trong 1 lượt, tự động che chắn cho đồng minh có HP thấp.
+[505] %1 đang che chắn cho đồng đội.
+[506] Đâm thần tốc
+[507] Tấn công một kẻ địch nhanh hơn bất kỳ ai.
+[508] %1 đã tung %2!
+[509] Đâm hai nhịp
+[510] Đánh 2 lần vào một kẻ địch.
+[511] %1 đã tung %2!
+[512] Xuyên giáp
+[513] Gây sát thương xuyên phòng thủ lên toàn bộ kẻ địch.
+[514] %1 đã tung %2!
+[515] Quát lớn
+[516] Khơi dậy ý chí chiến đấu của toàn bộ đồng minh, tăng sức tấn công.⤦Có thể chồng tối đa 2 lần.
+[517] %1 đã quát lớn!
+[518] Xoay vòng
+[519] Tấn công toàn bộ kẻ địch.
+[520] %1 đã tung %2!
+[521] Tâm không tạp niệm
+[522] Tăng một ít TP của bản thân.
+[523] %1 đã để tâm trí trống rỗng!
+[524] Loạn kích
+[525] Đánh 4 lần ngẫu nhiên vào 4 kẻ địch.
+[526] %1 đã tung %2!
+[527] -----Kỹ năng hệ đạo tặc
+[528] Chói mắt
+[529] Gây mù tối lên một kẻ địch.
+[530] %1 đã tung %2!
+[531] Khởi động
+[532] Tăng nhanh nhẹn của bản thân.
+[533] %1 đã bắt đầu %2!
+[534] Đạn chớp sáng
+[535] Gây mù tối lên toàn bộ kẻ địch.
+[536] %1 đã tung %2!
+[537] Chờ sơ hở
+[538] Tăng tỷ lệ rơi vật phẩm.
+[539] %1 đang chờ sơ hở.
+[540] Gọi gió
+[541] Gây sát thương hệ Gió lên toàn bộ kẻ địch.
+[542] %1 đã tung %2!
+[543] Ẩn nấp
+[544] Khó bị chọn làm mục tiêu.
+[545] %1 đã ẩn nấp.
+[546] -----Kỹ năng hệ võ sĩ
+[547] Quét chân
+[548] Gây sát thương và làm mất thăng bằng toàn bộ kẻ địch.
+[549] %1 đã tung %2!
+[550] Khí công thuật
+[551] Chữa suy yếu cho bản thân.
+[552] %1 đã dùng %2!
+[553] Đá xoay
+[554] Gây sát thương lớn lên toàn bộ kẻ địch.
+[555] %1 đã tung %2!
+[556] Mãnh hổ loạn vũ
+[557] Gây sát thương xuyên phòng thủ lên một kẻ địch.
+[558] %1 đã tung %2!
+[559] -----Kỹ năng hệ thợ săn
+[560] Bắn điểm
+[561] Giảm sức tấn công và sức phòng thủ của một kẻ địch.
+[562] %1 đã tung %2!
+[563] Bắn choáng
+[564] Bắn vào chân toàn bộ kẻ địch, làm mất thăng bằng.
+[565] %1 đã tung %2!
+[566] Bắn đồng đội
+[567] Gây sát thương 5 lần lên một kẻ địch.
+[568] %1 đã tung %2!
+[569] Mưa tên
+[570] Gây sát thương 2 lần lên toàn bộ kẻ địch.
+[571] %1 đã tung %2!
+[572] -----Dự phòng
+[573] Khung dành cho vật phẩm muốn hiển thị phía trên vật phẩm hồi phục.
+[574] -----Hồi phục
+[575] Thuốc hồi phục
+[576] Hồi 500 điểm HP.
+[577] Thuốc hồi phục cao cấp
+[578] Hồi 1500 điểm HP.
+[579] Thuốc hồi phục toàn phần
+[580] Hồi phục hoàn toàn HP.
+[581] Nước ma pháp
+[582] Hồi 300 điểm MP.
+[583] Thuốc kích thích
+[584] Hồi sinh khỏi bại chiến.（Hồi nửa HP）
+[585] Thảo dược giải trừ
+[586] Chữa mọi trạng thái bất thường trừ bại chiến.
+[587] Thuốc giải độc
+[588] Chữa ngộ độc, tê liệt.
+[589] Giọt kỳ diệu
+[590] Hồi nửa HP và MP.
+[591] Thuốc tiên
+[592] Hồi phục hoàn toàn HP và MP.
+[593] -----Đặc biệt
+[594] Thuốc giảm gặp địch
+[595] Trong một thời gian, giảm một nửa tỷ lệ gặp địch.
+[596] Thuốc tăng rơi đồ
+[597] Trong một thời gian,⤦tăng tỷ lệ nhận vật phẩm và tiền thưởng từ trận chiến.
+[598] -----Cường hóa
+[599] Tăng sinh lực
+[600] Tăng 50 điểm HP tối đa.
+[601] Tăng ma lực
+[602] Tăng 10 điểm MP tối đa.
+[603] Tăng sức mạnh
+[604] Tăng 3 điểm sức tấn công.
+[605] Tăng phòng thủ
+[606] Tăng 3 điểm sức phòng thủ.
+[607] Tăng ma pháp
+[608] Tăng 3 điểm sức ma pháp.
+[609] Tăng kháng phép
+[610] Tăng 3 điểm kháng ma pháp.
+[611] Tăng tốc độ
+[612] Tăng 3 điểm nhanh nhẹn.
+[613] Tăng may mắn
+[614] Tăng 3 điểm may mắn.
+[615] Kiếm ngắn
+[616] 【Kiếm】Thanh kiếm lưỡi ngắn, nhẹ và dễ sử dụng.
+[617] Kiếm dài
+[618] 【Kiếm】Thanh trường kiếm chiến đấu với độ sắc bén đáng tự hào.
+[619] Đại đao lưỡi cong
+[620] 【Kiếm】Thanh kiếm bản rộng với lưỡi cong.
+[621] Kiếm Mithril
+[622] 【Kiếm】Trường kiếm làm từ Mithril.
+[623] Kiếm Long
+[624] 【Kiếm】Thanh kiếm làm từ nanh rồng.
+[625] Trượng gỗ
+[626] 【Trượng】Cây trượng rẻ tiền phổ biến rộng rãi.
+[627] Gậy ma pháp
+[628] 【Trượng】Cây gậy phần nào khuếch đại ma lực của người dùng.
+[629] Gậy pháp lực
+[630] 【Trượng】Cây gậy bạc khuếch đại ma lực của người dùng.
+[631] Trượng Mithril
+[632] 【Trượng】Cây trượng Mithril khuếch đại ma lực của người dùng.
+[633] Trượng Long
+[634] 【Trượng】Cây trượng rồng khuếch đại ma lực của người dùng.
+[635] Chùy đá
+[636] 【Chùy xích】Chùy nối với quả cầu đá bằng xích ở đầu cán.
+[637] Chùy đồng
+[638] 【Chùy xích】Chùy nối với quả cầu đồng bằng xích ở đầu cán.
+[639] Chùy gai
+[640] 【Chùy xích】Chùy xích được gia cố bằng thép.
+[641] Chùy Mithril
+[642] 【Chùy xích】Chùy xích được gia cố bằng Mithril.
+[643] Chùy Long
+[644] 【Chùy xích】Chùy xích được gia cố bằng nanh rồng.
+[645] Rìu tay
+[646] 【Rìu】Chiếc rìu nhỏ dùng để chặt củi.
+[647] Rìu chiến
+[648] 【Rìu】Chiếc rìu hai lưỡi chế tạo để chiến đấu.
+[649] Rìu lưỡi liềm
+[650] 【Rìu】Chiến phủ với lưỡi hình trăng lưỡi liềm.
+[651] Rìu Mithril
+[652] 【Rìu】Chiến phủ làm từ Mithril.
+[653] Rìu Long
+[654] 【Rìu】Chiến phủ làm từ nanh rồng.
+[655] Thương ngắn
+[656] 【Thương】Cây thương ngắn chuyên để đâm.
+[657] Thương dài
+[658] 【Thương】Cây thương có cán dài nhất có thể.
+[659] Kích
+[660] 【Thương】Cây thương có lưỡi rìu gắn ở mũi.
+[661] Thương Mithril
+[662] 【Thương】Cây thương làm từ Mithril.
+[663] Thương Long
+[664] 【Thương】Cây thương làm từ nanh rồng.
+[665] Găng đấu
+[666] 【Găng】Găng đấu có gai ở phần nắm đấm.
+[667] Vuốt sắt
+[668] 【Móng vuốt】Vũ khí cận chiến gắn 4 móng vuốt ngắn.
+[669] Vuốt thép
+[670] 【Móng vuốt】Vũ khí cận chiến gắn móng vuốt thép.
+[671] Vuốt Mithril
+[672] 【Móng vuốt】Vũ khí cận chiến gắn móng vuốt Mithril.
+[673] Vuốt Long
+[674] 【Móng vuốt】Vũ khí cận chiến gắn móng vuốt rồng.
+[675] Cung ngắn
+[676] 【Cung】Cây cung ngắn chế tạo để săn bắn.
+[677] Trường cung
+[678] 【Cung】Cây trường cung chiến đấu với uy lực cao hơn.
+[679] Nỏ
+[680] 【Cung】Cây nỏ bắn tên bằng lò xo mạnh.
+[681] Nỏ Mithril
+[682] 【Cung】Cây nỏ bắn tên Mithril bằng lò xo mạnh.
+[683] Cung Long
+[684] 【Cung】Trường cung chiến đấu làm từ râu rồng.
+[685] Dao
+[686] 【Đoản kiếm】Con dao dùng được cả trong sinh hoạt.
+[687] Dao găm
+[688] 【Đoản kiếm】Đoản đao dùng trong cận chiến.
+[689] Dao rựa
+[690] 【Đoản kiếm】Đoản đao bản dày và chắc chắn.
+[691] Dao găm Mithril
+[692] 【Đoản kiếm】Đoản đao làm từ Mithril.
+[693] Dao găm Long
+[694] 【Đoản kiếm】Đoản đao làm từ nanh rồng.
+[695] -----Giáp
+[696] Áo vải
+[697] 【Trang bị thường】Áo vải thoáng khí.
+[698] Áo gi lê da
+[699] 【Trang bị thường】Áo gi lê làm từ da thuộc.
+[700] Trang phục mạo hiểm giả
+[701] 【Trang bị thường】Bộ đồ bền chịu được hành trình khắc nghiệt.
+[702] Da cứng
+[703] 【Trang bị thường】Áo gi lê da cứng ép.
+[704] Giáp đinh tán
+[705] 【Trang bị thường】Áo da thuộc gia cố bằng thép tấm.
+[706] Giáp vải
+[707] 【Trang bị nhẹ】Giáp làm từ vải bền.
+[708] Giáp da
+[709] 【Trang bị nhẹ】Giáp đan từ nhiều lớp da thuộc.
+[710] Giáp ngực đồng
+[711] 【Trang bị nhẹ】Giáp ngực bằng đồng.
+[712] Giáp ngực thép
+[713] 【Trang bị nhẹ】Giáp ngực bằng thép.
+[714] Giáp ngực Mithril
+[715] 【Trang bị nhẹ】Giáp ngực làm từ Mithril.
+[716] Giáp ngực Long
+[717] 【Trang bị nhẹ】Giáp ngực làm từ vảy rồng.
+[718] Giáp đồng
+[719] 【Trang bị nặng】Giáp bằng đồng.
+[720] Giáp thép
+[721] 【Trang bị nặng】Giáp bằng thép.
+[722] Giáp Mithril
+[723] 【Trang bị nặng】Giáp làm từ Mithril.
+[724] Giáp Long
+[725] 【Trang bị nặng】Giáp làm từ vảy rồng.
+[726] Áo choàng vải bông
+[727] 【Trang bị ma pháp】Áo choàng thông thường phổ biến rộng rãi.
+[728] Áo choàng lụa
+[729] 【Trang bị ma pháp】Áo choàng lụa cao cấp.
+[730] Áo choàng thuật sĩ
+[731] 【Trang bị ma pháp】Áo choàng khắc chữ rune.
+[732] Áo choàng hiền giả
+[733] 【Trang bị ma pháp】Áo choàng dệt ma lực.
+[734] Áo choàng nguyên tố
+[735] 【Trang bị ma pháp】Áo choàng tối thượng chứa sức mạnh của Tinh linh vương.
+[736] -----Khiên
+[737] Khiên tròn nhỏ
+[738] 【Khiên cỡ nhỏ】Khiên nhỏ dùng để gạt đòn.
+[739] Khiên tròn viền sắt
+[740] 【Khiên cỡ nhỏ】Khiên tròn gỗ gia cố viền sắt.
+[741] Khiên tròn gai
+[742] 【Khiên cỡ nhỏ】Khiên tròn có gai tấn công ở mặt trước.
+[743] Khiên nhỏ Mithril
+[744] 【Khiên cỡ nhỏ】Khiên nhỏ làm từ Mithril.
+[745] Khiên nhỏ Long
+[746] 【Khiên cỡ nhỏ】Khiên nhỏ làm từ vảy rồng.
+[747] Khiên gỗ
+[748] 【Khiên cỡ lớn】Khiên gỗ lớn bình thường.
+[749] Khiên đồng
+[750] 【Khiên cỡ lớn】Khiên lớn làm từ tấm đồng.
+[751] Khiên thép
+[752] 【Khiên cỡ lớn】Khiên lớn làm bằng thép.
+[753] Khiên Mithril
+[754] 【Khiên cỡ lớn】Khiên lớn làm từ Mithril.
+[755] Khiên Long
+[756] 【Khiên cỡ lớn】Khiên lớn làm từ vảy rồng.
+[757] Vòng tay gỗ
+[758] 【Trang bị ma pháp】Vòng tay được phù phép hộ mệnh.
+[759] Vòng tay đồng
+[760] 【Trang bị ma pháp】Vòng tay được phù phép hộ mệnh.
+[761] Vòng tay sắt
+[762] 【Trang bị ma pháp】Vòng tay được phù phép hộ mệnh.
+[763] Vòng tay Mithril
+[764] 【Trang bị ma pháp】Vòng tay được phù phép hộ mệnh.
+[765] Vòng tay Long
+[766] 【Trang bị ma pháp】Vòng tay được phù phép hộ mệnh.
+[767] -----Mũ giáp
+[768] Băng đô
+[769] 【Trang bị thường】Băng đô vải bảo vệ trán.
+[770] Băng đô da
+[771] 【Trang bị thường】Băng đô da bảo vệ trán.
+[772] Mũ da
+[773] 【Trang bị thường】Mũ làm từ da.
+[774] Khăn quấn đầu
+[775] 【Trang bị thường】Vải dày quấn nhiều lớp bảo vệ đầu.
+[776] Mũ có lông chim
+[777] 【Trang bị thường】Mũ thời trang gắn lông chim.
+[778] Mũ da mềm
+[779] 【Trang bị nhẹ】Mũ làm từ da thuộc.
+[780] Mũ gỗ
+[781] 【Trang bị nhẹ】Mũ bảo hiểm nhẹ làm từ gỗ.
+[782] Mũ đồng
+[783] 【Trang bị nhẹ】Mũ bảo hiểm nhẹ gia cố bằng đồng.
+[784] Mũ sắt
+[785] 【Trang bị nhẹ】Mũ bảo hiểm nhẹ gia cố bằng thép.
+[786] Mũ Mithril
+[787] 【Trang bị nhẹ】Mũ bảo hiểm nhẹ gia cố bằng Mithril.
+[788] Mũ Long
+[789] 【Trang bị nhẹ】Mũ bảo hiểm nhẹ gia cố bằng vảy rồng.
+[790] Mũ xích
+[791] 【Trang bị nặng】Mũ trùm đan từ xích nhỏ.
+[792] Mũ giáp đồng
+[793] 【Trang bị nặng】Mũ giáp làm từ đồng tấm dày.
+[794] Mũ giáp thép
+[795] 【Trang bị nặng】Mũ giáp làm từ thép tấm dày.
+[796] Mũ giáp Mithril
+[797] 【Trang bị nặng】Mũ giáp làm từ Mithril.
+[798] Mũ giáp Long
+[799] 【Trang bị nặng】Mũ giáp làm từ vảy rồng.
+[800] Mũ chóp nhọn
+[801] 【Trang bị ma pháp】Mũ tam giác vành rộng làm từ da thuộc.
+[802] Vòng miện
+[803] 【Trang bị ma pháp】Vòng miện giản dị được phù phép hộ mệnh.
+[804] Vòng miện bạc
+[805] 【Trang bị ma pháp】Vòng miện chạm bạc được phù phép hộ mệnh.
+[806] Vòng miện vàng
+[807] 【Trang bị ma pháp】Vòng miện vàng ròng được phù phép hộ mệnh.
+[808] Vòng miện Mithril
+[809] 【Trang bị ma pháp】Vòng miện Mithril được phù phép hộ mệnh.
+[810] Vòng miện hiền giả
+[811] 【Trang bị ma pháp】Vòng miện của hiền giả được phù phép hộ mệnh.
+[812] -----Trang sức
+[813] Đá hộ mệnh
+[814] 【Trang sức】Bùa tăng sức phòng thủ.
+[815] Nhẫn hộ mệnh
+[816] 【Trang sức】Nhẫn tăng sức phòng thủ.
+[817] Đá sức mạnh
+[818] 【Trang sức】Bùa tăng sức tấn công.
+[819] Nhẫn sức mạnh
+[820] 【Trang sức】Nhẫn tăng sức tấn công.
+[821] Đá tốc độ
+[822] 【Trang sức】Bùa tăng nhanh nhẹn.
+[823] Nhẫn tốc độ
+[824] 【Trang sức】Nhẫn tăng nhanh nhẹn.
+[825] Đá may mắn
+[826] 【Trang sức】Bùa tăng may mắn.
+[827] Nhẫn may mắn
+[828] 【Trang sức】Nhẫn tăng may mắn.
+[829] Đá ma pháp
+[830] 【Trang sức】Bùa tăng sức ma pháp.
+[831] Nhẫn ma pháp
+[832] 【Trang sức】Nhẫn tăng sức ma pháp.
+[833] Đá xạ thủ
+[834] 【Trang sức】Bùa tăng tỷ lệ trúng đòn.
+[835] Nhẫn xạ thủ
+[836] 【Trang sức】Nhẫn tăng tỷ lệ trúng đòn.
+[837] Đá bậc thầy
+[838] 【Trang sức】Bùa giảm 20% tiêu hao MP.
+[839] Nhẫn bậc thầy
+[840] 【Trang sức】Nhẫn giảm 50% tiêu hao MP.
+[841] Chống độc
+[842] 【Trang sức】Nhẫn khó bị ngộ độc, tê liệt.
+[843] Chống độc S
+[844] 【Trang sức】Nhẫn hoàn toàn chống ngộ độc, tê liệt.
+[845] Chống tinh thần
+[846] 【Trang sức】Nhẫn khó bị ngủ, câm lặng, hỗn loạn, mê hoặc, phẫn nộ.
+[847] Chống tinh thần S
+[848] 【Trang sức】Nhẫn hoàn toàn chống ngủ, câm lặng, hỗn loạn, mê hoặc, phẫn nộ.
+[849] Ra-đa kẻ địch
+[850] 【Trang sức】Trang sức tăng tỷ lệ ra đòn trước.
+[851] Chuông cảnh báo
+[852] 【Trang sức】Trang sức không còn bị đánh úp.
+[853] Tích trữ TP
+[854] 【Trang sức】Trang sức mang TP sang trận sau.
+[855] Nhẫn gan lì
+[856] 【Trang sức】Nhẫn tăng tỷ lệ tích TP.
+[857] Giữ MP
+[858] 【Trang sức】Vòng tay giảm mức tiêu hao MP.
+[859] Hộ vệ nguyên tố
+[860] 【Trang sức】Dưới sự phù hộ của tứ đại tinh linh,⤦giảm một nửa sát thương từ thuộc tính Lửa, Nước, Gió, Đất.
+[861] Kính ngắm
+[862] 【Trang sức】Trang sức tăng tỷ lệ trúng đòn.
+[863] Thỏ
+[864] Bại chiến
+[865] %1 đã gục ngã!
+[866] Đã hạ gục %1!
+[867] %1 đã đứng dậy!
+[868] Phòng thủ
+[869] Bất tử
+[870] Ngộ độc
+[871] %1 đã bị ngộ độc!
+[872] Đã làm %1 bị ngộ độc!
+[873] Độc của %1 đã hết!
+[874] Mù tối
+[875] %1 đã bị bóng tối bao trùm!
+[876] Đã nhấn chìm %1 trong bóng tối!
+[877] %1 đã hết mù tối!
+[878] Câm lặng
+[879] %1 đã bị câm lặng!
+[880] Đã làm %1 câm lặng!
+[881] %1 đã giải trừ câm lặng!
+[882] Phẫn nộ
+[883] %1 đã phẫn nộ!
+[884] Đã làm %1 phẫn nộ!
+[885] %1 đã tỉnh lại!
+[886] Hỗn loạn
+[887] %1 đã bị hỗn loạn!
+[888] Đã làm %1 hỗn loạn!
+[889] %1 đã tỉnh lại!
+[890] Mê hoặc
+[891] %1 đã bị mê hoặc!
+[892] Đã mê hoặc %1!
+[893] %1 đã tỉnh lại!
+[894] Ngủ
+[895] %1 đã ngủ!
+[896] Đã làm %1 ngủ!
+[897] %1 đang ngủ.
+[898] %1 đã tỉnh giấc!
+[899] Tê liệt
+[900] %1 tê cứng, không cử động được!
+[901] Đã làm %1 tê liệt!
+[902] Cơ thể %1 tê cứng, không nhúc nhích được!
+[903] %1 đã hết tê liệt!
+[904] Choáng
+[905] %1 đã mất thăng bằng!
+[906] %1 đã mất thăng bằng!
+[907] %1 đang mất thăng bằng……
+[908] %1 đã lấy lại thế đứng!
+[909] Hồi HP
+[910] Hồi MP
+[911] Hồi TP
+[912] Phản ma pháp
+[913] Che chắn
+[914] Khiêu khích
+[915] %1 trở nên dễ bị nhắm tới!
+[916] Ẩn nấp
+[917] %1 trở nên khó bị nhắm tới!
+[918] Phản đòn
+[919] Chống trạng thái bất thường
+[920] Giảm tiêu hao MP
+[921] Sức mạnh lửa
+[922] %1 đã khoác lên mình sức mạnh lửa.
+[923] %1 đã khoác lên mình sức mạnh lửa.
+[924] Sức mạnh băng
+[925] %1 đã khoác lên mình sức mạnh băng.
+[926] %1 đã khoác lên mình sức mạnh băng.
+[927] Sức mạnh sét
+[928] %1 đã khoác lên mình sức mạnh sét.
+[929] %1 đã khoác lên mình sức mạnh sét.
+[930] Giảm nửa gặp địch
+[931] Tiền thưởng và vật phẩm x2
+[932] Tôi đẩy dương vật đang cương cứng từ phía sau⤦vào giữa cặp đùi mềm mập của cô ấy
+[933] Cô thỏ
+[934] "Muốn làm bằng cách cọ đùi à…,⤦đúng là tên này biến thái thật chứ chẳng đùa."
+[935] Dũng giả
+[936] "Con thỏ này thật bất kính với Dũng giả nhé⤦có cặp đùi thế này ngay trước mắt mà không dùng mới là bất kính đấy!⤦"
+[937] Thỏ ta tuy vẻ mặt khó chịu⤦nhưng vẫn siết chặt đùi rồi bắt đầu động đậy
+[938] Cô thỏ
+[939] "Ư…♡"
+[940] Cô thỏ
+[941] "Ưư…♡ sao chỉ có thế mà⤦nó lại cứng ngắc lên thế này hả♡"
+[942] Nói vậy nhưng trông chẳng phải không vừa lòng,⤦Thỏ ta đỏ cả mặt
+[943] Cô thỏ
+[944] (Hơn nữa dương vật còn ve theo rãnh âm đạo⤦nên phía tao cũng thấy là lạ…♡)
+[945] Lôi cặp vú khủng ra khỏi bộ kimono,⤦Thỏ ta kẹp dương vật vào
+[946] Cô thỏ
+[947] "…Cả Ma Vương hết thuốc chữa kia,⤦đàn ông đúng là mê vú thật đấy."
+[948] Dũng giả
+[949] "Đương nhiên rồi! Con người ta đều lớn lên bằng vú đấy!⤦Không ai không thích cả!"
+[950] Dũng giả
+[951] "Với lại vú của mày dâm cực!⤦Nhìn cái dương vật đang căng gân này xem!"
+[952] Dũng giả
+[953] "U… ối!!!"
+[954] Đang còn mải ca ngợi vẻ đẹp của vú⤦thì Thỏ ta đột ngột vuốt dương vật lên xuống
+[955] Cô thỏ
+[956] "Hiểu rồi thì lo mà xuất tinh nhanh đi."
+[957] Dũng giả
+[958] "Con thỏ nàyyy~…!"
+[959] Cô thỏ
+[960] "Ưư… phải ở tư thế xấu hổ thế này…"
+[961] Tôi lột sạch Thỏ ra rồi⤦ra lệnh cho cô ấy chổng mông về phía dương vật
+[962] Cô thỏ
+[963] "Xong trận rồi thì liệu hồn đấy~…"
+[964] Dũng giả
+[965] "Con bé cứng đầu mà lại chổng mông ra để được đâm dương vật vào,⤦dâm vãi…"
+[966] \{Sụp!
+[967] Cô thỏ
+[968] "!… Ối… to hơn tao tưởng đấy!"
+[969] Dũng giả
+[970] "Ơ kìa, mới có cái đầu thôi đấy."
+[971] Cô thỏ
+[972] "B-biết rồi mà♡ đợi chút đã…♡"
+[973] Thỏ ta cố làm quen với vật lạ đang xâm nhập vào mình,⤦chậm rãi động đậy
+[974] Nhóp…♡ nhóp…♡
+[975] Chậm rãi, nhưng tôi cảm nhận được cái âm đạo nóng rực⤦đang mút chặt lấy dương vật
+[976] Cô thỏ
+[977] "Cái này…♡ tao sẽ vắt…♡⤦cho cạn kiệt luôn…♡♡♡ ư♡"
+[978] Tôi nhấc cả hai chân Thỏ lên,⤦để lộ trọn vẹn âm đạo
+[979] Cô thỏ
+[980] "Hể!! Này, làm cái gì thế hả!"
+[981] Cô thỏ
+[982] "Sao cứ thích mấy cái tư thế kỳ quặc thế hả⤦nghề của mày chắc không phải Dũng giả mà là biến thái ấy chứ?"
+[983] Dũng giả
+[984] "Để cho nói thì con thỏ như mày cứ đanh đá cắn càn…"
+[985] Thỏ ta vẫn càu nhàu, nhưng tôi⤦không để cô ấy nói thêm mà cứ thế đẩy vào
+[986] Nhụp nhụp… chụt!
+[987] Cô thỏ
+[988] "!!!…♡"
+[989] Cô thỏ
+[990] (Bị đâm vào ở tư thế kỳ quặc nên cảm giác bị ép dữ lắm♡⤦theo phản xạ tao siết âm đạo lại mất♡)
+[991] Dũng giả
+[992] "UỐI! Mới có cái đầu vào mà đã siết thế này!⤦Con thỏ dâm này đúng là âm đạo tuyệt phẩm!"
+[993] Cô thỏ
+[994] "Ai dâm hả♡⤦chỉ là dương vật của mày yếu thôi♡"
+[995] Dũng giả
+[996] "Thằng này, vậy thì xem ai mới là đồ cùi bắp!"
+[997] Tôi cứ thế đập hông, bắt đầu ra vào
+[998] \{Bạch!♡ Đụp♡ Bép!♡
+[999] Ra vào ở tốc độ không nhanh cũng không chậm,⤦cứ thế ve theo điểm G
+[1000] Cô thỏ
+[1001] "♡ Cứ nhắm vào chỗ rần rần mà đánh♡⤦làm như muốn bắt tao lên đỉnh, thấy ghét thật♡"
+[1002] Dũng giả
+[1003] "Sướng thế rồi mà còn tỏ ra thản nhiên…"
+[1004] Cô thỏ
+[1005] "Ô ô ô!♡♡ Cái này nguy rồi♡⤦hoàn toàn♡ không chống cự được♡ nên không thoát khỏi khoái cảm được♡"
+[1006] Thỏ ta đẩy tôi ngã rồi⤦hớn hở ngồi lên
+[1007] Tôi để mặc⤦một Dũng giả đã hạ được Ma Vương mà dễ bị đẩy ngã thế này thì⤦cũng hơi kỳ
+[1008] Cái suy nghĩ ấy bị hai quả núi lớn nối liền trước mắt⤦thổi bay trong tích tắc
+[1009] Cô thỏ
+[1010] "Hí hí, để bị chiếm vị trí trên dễ dàng thế⤦thì Dũng giả hết thời rồi."
+[1011] Cô thỏ
+[1012] "Muốn tao vắt kiệt đến thế cơ à."
+[1013] Dũng giả
+[1014] "Dù ở thế yếu thì thắng vẫn là Dũng giả!"
+[1015] Tôi nói cứng vậy thôi,⤦chứ thật ra tình cảnh này chính là kết quả⤦của cái mong muốn được con gái hành cho
+[1016] Cô thỏ
+[1017] "Rồi rồi, tao sẽ bịt cái mồm cứng ấy⤦bằng âm đạo của tao♡"
+[1018] Nói rồi, Thỏ ta dồn trọng lượng xuống⤦từ từ nuốt dương vật vào
+[1019] Cô thỏ
+[1020] (Đ-đùa à… đã chiếm vị trí trên, nắm quyền chủ động rồi mà⤦cái dương vật này to hơn tao nghĩ…)
+[1021] Dũng giả
+[1022] "Sao thế? Sợ rồi à?"
+[1023] Cô thỏ
+[1024] "Còn giả vờ gì nữa! Tao sẽ dùng âm đạo của tao⤦bắt cái dương vật xuất tinh sớm của mày xuất tinh ngay lập tức!"
+[1025] Nói vậy, Thỏ ta bắt đầu nhảy trên hông tôi,⤦nhưng trong miệng đã lẫn cả tiếng rên
+[1026] Tôi đẩy dương vật đang cương cứng từ phía sau⤦vào giữa cặp đùi mềm mập của cô ấy
+[1027] Cô thỏ
+[1028] "Muốn làm bằng cách cọ đùi à…,⤦đúng là tên này biến thái thật chứ chẳng đùa."
+[1029] Dũng giả
+[1030] "Con thỏ này thật bất kính với Dũng giả nhé⤦có cặp đùi thế này ngay trước mắt mà không dùng mới là bất kính đấy!⤦"
+[1031] Thỏ ta tuy vẻ mặt khó chịu⤦nhưng vẫn siết chặt đùi rồi bắt đầu động đậy
+[1032] Cô thỏ
+[1033] "Ư…♡"
+[1034] Cô thỏ
+[1035] "Ưư…♡ sao chỉ có thế mà⤦nó lại cứng ngắc lên thế này hả♡"
+[1036] Nói vậy nhưng trông chẳng phải không vừa lòng,⤦Thỏ ta đỏ cả mặt
+[1037] Cô thỏ
+[1038] (Hơn nữa dương vật còn ve theo rãnh âm đạo⤦nên phía tao cũng thấy là lạ…♡)
+[1039] Dũng giả
+[1040] "Sao tự nhiên cọ đùi mà trông mày sướng thế?"
+[1041] Cô thỏ
+[1042] "! Biết làm sao được! Tại dương vật của mày⤦to quá đấy! Âm đạo bị kích thích mất rồi!♡"
+[1043] Con này cứ gắt gỏng mà dễ thương thật…
+[1044] Cô thỏ
+[1045] "Này♡ sao lại cứng thêm thế hả♡ biến thái♡"
+[1046] Tôi tăng tốc hông theo cảm giác xuất tinh đang dâng lên
+[1047] Cô thỏ
+[1048] "Nhanh lên~…♡ mau xuất tinh đi nào~~♡"
+[1049] Dũng giả
+[1050] "Tao sẽ đáp lại kỳ vọng mà xuất tinh đây, nên hãy nhẹ nhàng bọc tay lại⤦mà hứng lấy!!!"
+[1051] Dũng giả
+[1052] "Khốn thật! Dùng cặp đùi dâm đãng đó mà vắt kiệt tinh trùng của tao đi, con thỏ dâm!"
+[1053] \{Bắn vọt~ phụt phụt~~~
+[1054] Dũng giả
+[1055] "Ôôô~~~ sướng quá~~~♡⤦được bàn tay giữ chặt nên có cảm giác dính sát, xuất tinh được nhiều ghê♡"
+[1056] Dũng giả
+[1057] "Mau thụ tinh trong lòng bàn tay của Thỏ đi!"
+[1058] Cô thỏ
+[1059] "…Đúng là… tệ thật…♡"
+[1060] Lôi cặp vú khủng ra khỏi bộ kimono,⤦Thỏ ta kẹp dương vật vào
+[1061] Cô thỏ
+[1062] "…Cả Ma Vương hết thuốc chữa kia,⤦đàn ông đúng là mê vú thật đấy."
+[1063] Dũng giả
+[1064] "Đương nhiên rồi! Con người ta đều lớn lên bằng vú đấy!⤦Không ai không thích cả!"
+[1065] Dũng giả
+[1066] "Với lại vú của mày dâm cực!⤦Nhìn cái dương vật đang căng gân này xem!"
+[1067] \{Bạch♡ bạch♡
+[1068] Dũng giả
+[1069] "U… ối!!!"
+[1070] Đang còn mải ca ngợi vẻ đẹp của vú⤦thì Thỏ ta đột ngột vuốt dương vật lên xuống
+[1071] Cô thỏ
+[1072] "Hiểu rồi thì lo mà xuất tinh nhanh đi."
+[1073] Dũng giả
+[1074] "Con thỏ nàyyy~…!"
+[1075] Thỏ ta vẻ chán chường nhưng vẫn thuần thục⤦dùng bộ ngực nảy nở vuốt dương vật
+[1076] Chắc hẳn ngày nào cũng làm thế với Ma Vương⤦nghĩ đến đó tự nhiên thấy bực mình…
+[1077] Nhưng mà kệ, sướng thật⤦Thỏ kẹp ngực giỏi quá mức!
+[1078] \{Bạch♡ bạch♡⤦đụp♡ bép♡
+[1079] Cô thỏ
+[1080] "A! Nó giật giật rồi kìa!⤦Này! Có vẻ nhanh đấy!?"
+[1081] Dũng giả
+[1082] "Ối♡⤦im đi… cứ thế mà xuất tinh đấy!"
+[1083] Cô thỏ
+[1084] "Hể! Đợi đã, nhanh hơn tao nghĩ!"
+[1085] Cô thỏ
+[1086] "Ưn!!"
+[1087] Thỏ ta nhắm mắt đề phòng cú xuất tinh,⤦nhưng vẫn tiếp tục dùng ngực vuốt dương vật
+[1088] Gì thế này, dễ thương thật
+[1089] Cô thỏ
+[1090] \{Mau xuất tinh đi nào~~~💢
+[1091] \{Phụt phụt~ bắn tóe♡ bụp♡
+[1092] Cô thỏ
+[1093] "~~~~!"
+[1094] Cô thỏ
+[1095] "Bắn vào mắt thì sao hả!⤦Đồ xuất tinh sớm! Dương vật ngốc!"
+[1096] Cô thỏ
+[1097] "Ưư… phải ở tư thế xấu hổ thế này…"
+[1098] Tôi lột sạch Thỏ ra rồi⤦ra lệnh cho cô ấy chổng mông về phía dương vật
+[1099] Cô thỏ
+[1100] "Xong trận rồi thì liệu hồn đấy~…"
+[1101] Dũng giả
+[1102] "Con bé cứng đầu mà lại chổng mông ra để được đâm dương vật vào,⤦dâm vãi…"
+[1103] \{Sụp!
+[1104] Cô thỏ
+[1105] "!… Ối… to hơn tao tưởng đấy!"
+[1106] Dũng giả
+[1107] "Ơ kìa, mới có cái đầu thôi đấy."
+[1108] Cô thỏ
+[1109] "B-biết rồi mà♡ đợi chút đã…♡"
+[1110] Thỏ ta cố làm quen với vật lạ đang xâm nhập vào mình,⤦chậm rãi động đậy
+[1111] Nhóp…♡ nhóp…♡
+[1112] Chậm rãi, nhưng tôi cảm nhận được cái âm đạo nóng rực⤦đang mút chặt lấy dương vật
+[1113] Cô thỏ
+[1114] "Cái này…♡ tao sẽ vắt…♡⤦cho cạn kiệt luôn…♡♡♡ ư♡"
+[1115] Dũng giả
+[1116] "Khốn! Đừng hòng xoay tao như chong chóng! Đây!"
+[1117] Về phía cái mông đang động chậm rãi,⤦tôi đáp trả bằng những cú đập hông dữ dội
+[1118] \{Bạch! Nhóp! Bụp bụp!!
+[1119] Cô thỏ
+[1120] "Ô ô!♡♡ Đ-đợi♡♡♡ đã♡♡…⤦tự♡ nhiên♡ mà♡♡ động♡♡!!"
+[1121] Cô thỏ
+[1122] "Ô hô!♡♡♡ …ư ô♡⤦dương vật♡♡♡ nhanh quá♡♡ nên là…♡♡"
+[1123] Tôi càng động nhanh bao nhiêu,⤦bên trong âm đạo Thỏ càng siết chặt bấy nhiêu
+[1124] Dũng giả
+[1125] "! Cái âm đạo gì thế này!⤦Càng đòi bao nhiêu nó càng siết lại bấy nhiêu!⤦Con thỏ tham lam này!"
+[1126] Cô thỏ
+[1127] "♡♡♡ Đ-đâu♡ không♡♡♡♡ phải♡♡⤦…nhưng♡ mà♡♡ tự♡ nhiên♡♡"
+[1128] Cô thỏ
+[1129] "A!♡ tới♡♡ dương vật♡ phồng♡ lên♡♡⤦rồi♡ tinh trùng♡ bị♡ bắn♡ ra♡♡"
+[1130] Dũng giả
+[1131] \{B-bắn!!!!
+[1132] \{Bắn vọt grừ grừ~~~♡♡♡♡♡⤦phụt~~~~~!!♡♡♡♡ đụp♡
+[1133] Một lượng lớn tinh dịch phóng ra từ dương vật,⤦và âm đạo tham lam nuốt trọn từng chút
+[1134] \{Ực♡ ực♡
+[1135] Thỏ ta sắp đổ sụp đến nơi,⤦cất giọng nhỏ xíu nói
+[1136] Cô thỏ
+[1137] "Th-… thấy chưa…♡ vậy là…♡♡⤦tao♡ thắng♡♡…♡"
+[1138] Tôi nhấc cả hai chân Thỏ lên,⤦để lộ trọn vẹn âm đạo
+[1139] Cô thỏ
+[1140] "Hể!! Này, làm cái gì thế hả!"
+[1141] Cô thỏ
+[1142] "Sao cứ thích mấy cái tư thế kỳ quặc thế hả⤦nghề của mày chắc không phải Dũng giả mà là biến thái ấy chứ?"
+[1143] Dũng giả
+[1144] "Để cho nói thì con thỏ như mày cứ đanh đá cắn càn…"
+[1145] Thỏ ta vẫn càu nhàu, nhưng tôi⤦không để cô ấy nói thêm mà cứ thế đẩy vào
+[1146] Nhụp nhụp… chụt!
+[1147] Cô thỏ
+[1148] "!!!…♡"
+[1149] Cô thỏ
+[1150] (Bị đâm vào ở tư thế kỳ quặc nên cảm giác bị ép dữ lắm♡⤦theo phản xạ tao siết âm đạo lại mất♡)
+[1151] Dũng giả
+[1152] "UỐI! Mới có cái đầu vào mà đã siết thế này!⤦Con thỏ dâm này đúng là âm đạo tuyệt phẩm!"
+[1153] Cô thỏ
+[1154] "Ai dâm hả♡⤦chỉ là dương vật của mày yếu thôi♡"
+[1155] Dũng giả
+[1156] "Thằng này, vậy thì xem ai mới là đồ cùi bắp!"
+[1157] Tôi cứ thế đập hông, bắt đầu ra vào
+[1158] \{Bạch!♡ Đụp♡ Bép!♡
+[1159] Ra vào ở tốc độ không nhanh cũng không chậm,⤦cứ thế ve theo điểm G
+[1160] Cô thỏ
+[1161] "♡ Cứ nhắm vào chỗ rần rần mà đánh♡⤦làm như muốn bắt tao lên đỉnh, thấy ghét thật♡"
+[1162] Dũng giả
+[1163] "Sướng thế rồi mà còn tỏ ra thản nhiên…"
+[1164] Nhưng nhanh hơn nữa thì tôi cũng nguy⤦hay là dương vật của tôi cùi bắp thật…?
+[1165] Không! Dương vật tao không cùi!⤦Tao sẽ chứng minh ngay tại đây!!
+[1166] Quyết tâm vậy, tôi tăng tốc đập hông⤦một cách lộ liễu
+[1167] Cô thỏ
+[1168] "Hả!♡ tự nhiên♡♡♡ nhanh♡♡"
+[1169] Cô thỏ
+[1170] "Ô ô ô!♡♡ Cái này nguy rồi♡⤦hoàn toàn♡ không chống cự được♡ nên không thoát khỏi khoái cảm được♡"
+[1171] Dũng giả
+[1172] "S-sao! Đâu có cùi chút nào chứ!!"
+[1173] Nói thế chứ tôi cũng sắp toang,⤦cảm giác giới hạn khoái cảm đang đến gần
+[1174] Ai lên đỉnh trước ở đây là đồ cùi!⤦Cả hai đều tin chắc như vậy
+[1175] Dũng giả
+[1176] "Nhanh lên! Lên đi——!!!"
+[1177] Cô thỏ
+[1178] "Ô!♡ mày♡ xuất tinh♡♡♡ trước đi~~~♡♡"
+[1179] Thỏ ta đang phun nước nhưng nói là chưa lên đỉnh⤦nên chắc là chưa thật
+[1180] Đang nghĩ vẩn vơ thế trong đầu thì⤦chắc là mất tập trung, tôi chạm giới hạn
+[1181] \{Bắn vọt grừ grừ♡♡♡♡♡ nhóp nhép♡⤦phụt phụt♡♡ bụp♡
+[1182] Cô thỏ
+[1183] \{Ô ô ô ô ô!♡♡♡♡♡♡♡♡♡⤦♡♡♡♡♡♡♡♡♡♡♡
+[1184] Tầm mắt tôi nhấp nháy đốm sáng,⤦vài giây không nghĩ được gì
+[1185] Cô thỏ
+[1186] "♡♡…♡⤦bắt được mày xuất tinh rồi…♡ đồ cùi bắp là mày chứ…♡"
+[1187] Cô thỏ
+[1188] "♡ tao chưa lên đỉnh đâu♡…♡"
+[1189] Dũng giả
+[1190] "…Ra thế…"
+[1191] Thỏ ta đẩy tôi ngã rồi⤦hớn hở ngồi lên
+[1192] Tôi để mặc⤦một Dũng giả đã hạ được Ma Vương mà dễ bị đẩy ngã thế này thì⤦cũng hơi kỳ
+[1193] Cái suy nghĩ ấy bị hai quả núi lớn nối liền trước mắt⤦thổi bay trong tích tắc
+[1194] Cô thỏ
+[1195] "Hí hí, để bị chiếm vị trí trên dễ dàng thế⤦thì Dũng giả hết thời rồi."
+[1196] Cô thỏ
+[1197] "Muốn tao vắt kiệt đến thế cơ à."
+[1198] Dũng giả
+[1199] "Dù ở thế yếu thì thắng vẫn là Dũng giả!"
+[1200] Tôi nói cứng vậy thôi,⤦chứ thật ra tình cảnh này chính là kết quả⤦của cái mong muốn được con gái hành cho
+[1201] Cô thỏ
+[1202] "Rồi rồi, tao sẽ bịt cái mồm cứng ấy⤦bằng âm đạo của tao♡"
+[1203] Nói rồi, Thỏ ta dồn trọng lượng xuống⤦từ từ nuốt dương vật vào
+[1204] Cô thỏ
+[1205] (Đ-đùa à… đã chiếm vị trí trên, nắm quyền chủ động rồi mà⤦cái dương vật này to hơn tao nghĩ…)
+[1206] Dũng giả
+[1207] "Sao thế? Sợ rồi à?"
+[1208] Cô thỏ
+[1209] "Còn giả vờ gì nữa! Tao sẽ dùng âm đạo của tao⤦bắt cái dương vật xuất tinh sớm của mày xuất tinh ngay lập tức!"
+[1210] Nói vậy, Thỏ ta bắt đầu nhảy trên hông tôi,⤦nhưng trong miệng đã lẫn cả tiếng rên
+[1211] Dù vậy, cái âm đạo chật khít⤦và cách lắc hông điêu luyện đang chắc chắn dẫn tôi tới đỉnh
+[1212] Dũng giả
+[1213] "Khụ! Đúng là thiếp của Ma Vương!⤦Tao đây chỉ là trò trẻ con với mày thôi hả."
+[1214] Cô thỏ
+[1215] "Đương♡ nhiên♡ rồi…♡⤦…♡…♡"
+[1216] Hai quả núi lắc lư trước mắt khiêu khích vô cùng,⤦dương vật tôi cứng dần lên
+[1217] Cô thỏ
+[1218] "A!♡ này! Dương vật cứng lên thế thì⤦khó động rồi♡♡ đừng có cứng lên chứ♡"
+[1219] Dũng giả
+[1220] "Nói vô lý thế! Khốn! Vậy tao cũng động đây!"
+[1221] Cô thỏ
+[1222] "Ô ô ô!♡♡♡♡ tự♡♡ động♡ đấy♡"
+[1223] Tôi vừa động, bên trong âm đạo Thỏ⤦đã siết chặt hơn lúc trước
+[1224] Dũng giả
+[1225] "Tệ rồi! Định để Thỏ lên đỉnh trước⤦mà thế này thì tao cũng lên mất!"
+[1226] \{Bắn vọt grừ grừ♡♡♡♡♡ nhóp nhép♡⤦phụt phụt♡♡ bụp♡
+[1227] Cô thỏ
+[1228] "Ô ô…♡ xuất tinh sâu bên trong kìa♡♡⤦bắn ướt nhẹp hết rồi♡♡"
+[1229] Dũng giả
+[1230] "!! Bên trong co giật dữ dội,⤦còn vắt đến giọt cuối nữa! Có thai đi!"
+[1231] Xuất tinh gần hết,⤦Thỏ ta nói với vẻ mặt vừa đắc thắng vừa chán chường
+[1232] Cô thỏ
+[1233] "…đồ ngốc…♡"
+[1234] Cô thỏ
+[1235] T-tao sẽ vắt kiệt cho mày xem!
+[1236] Cô thỏ
+[1237] Liệu hồn đấy!
+[1238] Cô thỏ
+[1239] A, này, làm gì thế hả!
+[1240] Cô thỏ
+[1241] "Hí hí♡ có vẻ tới giới hạn rồi nhỉ!⤦hihi♡ gì chứ, có ghê gớm gì đâu♡"
+[1242] Cô thỏ
+[1243] "Hết rồi nhé! Tao vắt kiệt mày đây!"
+[1244] Tóm tắt⤦—— Dũng giả đã một mình đánh bại Ma Vương, nhưng lại thua⤦trong trận làm tình với Minotauros, thiếp của Ma Vương
+[1245] Thế nhưng, đúng lúc anh ta định lợi dụng cô nàng đang đau lòng⤦để đưa về nhà thì……
+[1246] ???
+[1247] \{ĐỨNG LẠI ĐÃAAAAAAA——!
+[1248] Dũng giả
+[1249] "C-cái gì!?"
+[1250] Cô thỏ
+[1251] "Sao lại dễ dãi đi theo thế hả!?⤦Tên này là kẻ đã hạ Ma Vương đấy!"
+[1252] Cô bò
+[1253] "A, Thỏ cũng đi cùng không ạ~?"
+[1254] Cô thỏ
+[1255] "Con bò ngốc này! Ngốc ngốc ngốc!!⤦Với lại làm tình cái gì mà làm tình!"
+[1256] Cô thỏ
+[1257] "Làm thế thì Dũng giả sướng chứ sao!"
+[1258] Cô bò
+[1259] "Không phải thế đâu ạ! Dù bằng cách nào mà hạ được⤦Dũng giả thì Ma Vương dưới suối vàng cũng sẽ vui ạ!"
+[1260] Cô bò
+[1261] "Anh cũng nghĩ thế đúng không ạ? Dũng giả♡"
+[1262] Dũng giả
+[1263] "ĐÚNG… LÀ… VẬY…"
+[1264] Cô thỏ
+[1265] "Sao tự nhiên thân thiết thế hả!!!!"
+[1266] Cô bò
+[1267] "Em được anh ấy làm cho trong âm đạo sướng lắm ạ♡"
+[1268] Cô thỏ
+[1269] "Ai bảo nói chơi chữ đâu!⤦…(Thích đến thế cơ à)"
+[1270] Cô bò
+[1271] "Nói thế thôi chứ Thỏ cũng đến để trả thù⤦cho Ma Vương đúng không ạ?"
+[1272] Cô thỏ
+[1273] "Không, tao đâu có làm tình kiểu đánh nhau như mày!"
+[1274] Dũng giả
+[1275] "…Sợ thua à?"
+[1276] Cô thỏ
+[1277] "…Hả?"
+[1278] Cô bò
+[1279] "A, ra là thế ạ♡⤦không sao đâu, vì Dũng giả là người xuất tinh sớm mà♡"
+[1280] Dũng giả
+[1281] "Ơ…,"
+[1282] Cô thỏ
+[1283] "…không…,"
+[1284] Cô thỏ
+[1285] \{Thì làm chứ sao!!!
+[1286] Cô thỏ
+[1287] "S-sao!?⤦Đây là thực lực của tao! Biết tay chưa?"
+[1288] Cô bò
+[1289] "Nhưng mà đây là trận đấu làm tình nhé ạ."
+[1290] Dũng giả
+[1291] "Chịu rồi, không thắng nổi kỹ năng làm tình của mày."
+[1292] Cô thỏ
+[1293] "Ư… tinh dịch của mày…,⤦dính nhớp, nửa như đặc quánh ấy."
+[1294] Cô thỏ
+[1295] "Lỡ có gì thì mày phải chịu trách nhiệm đấy!"
+[1296] Dũng giả
+[1297] "Ơơơơ!!! Thật á!?"
+[1298] Cô thỏ
+[1299] "A, đương nhiên rồi! Đồ biến thái!!"
+[1300] Cô bò
+[1301] "Thôi nào Dũng giả⤦đây cũng là số phận kẻ bại trận mà♡"
+[1302] Cô bò
+[1303] "Mà Thỏ cũng chỉ thắng sát nút thôi ạ."
+[1304] Đúng là tôi đã xuất tinh nên tôi thua…⤦mà khoan, trận này có cách nào để tôi thắng không vậy?
+[1305] Đang nghĩ mấy chuyện ngoài lề như thế thì⤦chắc là quen thói thua rồi…
+[1306] Dương vật
+[1307] \{Cương lên vùn vụt
+[1308] Tất cả
+[1309] A…,
+[1310] Cô thỏ
+[1311] \{Sao lại cứng nữa rồi hả!!! Đồ biến thái!
+[1312] Cô bò
+[1313] "Dũng giả ngày càng yếu trước⤦chuyện dâm rồi ạ~♡"
+[1314] Còn tiếp….
+[1315] Chiến đấu lại
+[1316] Xem cảnh H
+[1317] Lưu
+[1318] Về màn hình tiêu đề
+[1319] Cọ đùi
+[1320] Kẹp ngực
+[1321] Từ phía sau
+[1322] Nữ cưỡi
+[1323] Bế đứng
+[1324] Quay lại

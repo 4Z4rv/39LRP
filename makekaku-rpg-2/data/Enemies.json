@@ -1,0 +1,4 @@
+[
+null,
+{"id":1,"actions":[],"battlerHue":0,"battlerName":"妖狐立ち絵","dropItems":[{"dataId":1,"denominator":1,"kind":0},{"dataId":1,"denominator":1,"kind":0},{"dataId":1,"denominator":1,"kind":0}],"exp":10,"traits":[{"code":22,"dataId":0,"value":0.95},{"code":22,"dataId":1,"value":0.05},{"code":31,"dataId":1,"value":0}],"gold":5,"name":"Thỏ","note":"","params":[999999,0,25,999,20,20,0,20]}
+]
