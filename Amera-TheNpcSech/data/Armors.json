@@ -1,0 +1,15 @@
+[
+null,
+{"id":1,"atypeId":1,"description":"Bộ giáp nhẹ và bền được làm cho tuần kiểm sĩ","etypeId":2,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":137,"name":"Giáp Lordplate","note":"","params":[0,0,0,60,0,0,0,0],"price":0},
+{"id":2,"atypeId":1,"description":"Áo choàng đen tuyền giảm một nửa hiệu quả phép","etypeId":3,"traits":[{"code":22,"dataId":1,"value":0},{"code":23,"dataId":7,"value":0.5}],"iconIndex":139,"name":"Áo choàng đen","note":"","params":[0,0,0,10,0,20,0,0],"price":0},
+{"id":3,"atypeId":1,"description":"Nhẫn đỏ kỳ lạ làm tăng ma lực","etypeId":5,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":145,"name":"Nhẫn đỏ","note":"","params":[0,0,0,5,50,0,0,0],"price":0},
+{"id":4,"atypeId":1,"description":"Áo choàng chuyên cho đại ma đạo sư do Học viện phép thuật Alzas tặng","etypeId":2,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":154,"name":"Áo pháp sư","note":"","params":[0,0,0,45,0,30,0,0],"price":0},
+{"id":5,"atypeId":1,"description":"Ruy băng buộc tóc\nChỉ đeo vì thời trang","etypeId":3,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":149,"name":"Ruy băng","note":"","params":[0,0,0,2,0,0,0,0],"price":0},
+{"id":6,"atypeId":1,"description":"Trang sức cho nữ đeo ở tai\nHầu như không có hiệu quả phòng thủ","etypeId":4,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":147,"name":"Khuyên tai","note":"","params":[0,0,0,1,0,0,0,0],"price":0},
+{"id":7,"atypeId":1,"description":"Vòng tay tương truyền phong ấn nước mắt thiên thần","etypeId":3,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":144,"name":"Vòng tay Tear","note":"","params":[0,0,0,20,0,60,0,0],"price":0},
+{"id":8,"atypeId":1,"description":"Áo choàng bí ẩn chứa sức mạnh tinh linh","etypeId":2,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":138,"name":"Áo choàng tinh linh","note":"","params":[0,0,0,50,0,50,0,0],"price":0},
+{"id":9,"atypeId":1,"description":"Đá phép cần để triệu hồi tinh linh","etypeId":4,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":302,"name":"Đá triệu hồi","note":"","params":[0,0,0,0,0,0,0,0],"price":0},
+{"id":10,"atypeId":1,"description":"Giáp được làm nhẹ để không hạn chế cử động","etypeId":2,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":137,"name":"Giáp nhẹ","note":"","params":[0,0,0,52,0,0,0,0],"price":0},
+{"id":11,"atypeId":1,"description":"Vòng tay làm bằng bạc đặc biệt mang ma lực","etypeId":3,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":144,"name":"Vòng tay bạc","note":"","params":[0,0,0,10,10,0,0,0],"price":0},
+{"id":12,"atypeId":1,"description":"Bùa tăng nhanh nhẹn và tỷ lệ né","etypeId":4,"traits":[{"code":22,"dataId":1,"value":0.1}],"iconIndex":147,"name":"Bùa tốc độ","note":"","params":[0,0,0,1,0,0,30,0],"price":0}
+]

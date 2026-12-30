@@ -1,0 +1,8 @@
+[
+null,
+{"id":1,"battlerName":"","characterIndex":0,"characterName":"player","classId":1,"equips":[1,1,2,0,2],"faceIndex":0,"faceName":"","traits":[{"code":53,"dataId":1,"value":1},{"code":53,"dataId":2,"value":1},{"code":53,"dataId":3,"value":1},{"code":53,"dataId":4,"value":1},{"code":53,"dataId":5,"value":1},{"code":54,"dataId":4,"value":1},{"code":54,"dataId":5,"value":1}],"initialLevel":50,"maxLevel":99,"name":"Rector","nickname":"","note":"","profile":"Theo lệnh nhà vua, chu du khắp các vùng để phá án — một Tuần Kiểm Sĩ.\nTuổi trẻ mà đã đưa bao vụ án hóc búa đến hồi kết."},
+{"id":2,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":3,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":4,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":5,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""}
+]
