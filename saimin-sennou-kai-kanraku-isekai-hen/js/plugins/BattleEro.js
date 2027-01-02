@@ -50,7 +50,7 @@
         }
         voice(k, touch ? pick(["touch1", "touch2"]) : p >= 75 ? pick(["high1", "high2"]) : p >= 40 ? pick(["mid1", "mid2"]) : pick(["hit1", "hit2", "hit3"]));
         const kind = cutKind(target, st); if (kind && cutinChance(target, st)) playCutin(k, kind, this.item().name, cutMoan(target));
-        if (p >= 75 && !target._said75) { target._said75 = true; log(`${target.name()}の体が熱く火照っている……！`); }
+        if (p >= 75 && !target._said75) { target._said75 = true; log(`Cơ thể ${target.name()} nóng bừng lên……!`); }
     };
 
     // カットインの頻度（2026-10-20 制作者）：その戦闘で系統ごとに初回は必ず・2回目以降は3回に1回
@@ -71,15 +71,15 @@
                 e._stripStage = stage; { const st = outfitSt(e); e._battlerName = st && stage === 1 ? `proto/${k}_st${st}_s1` : `proto/${k}_s${stage}`; }
                 $gameScreen.startFlash([255, 255, 255, 200], 20); AudioManager.playSe({ name: "Slash1", volume: 90, pitch: 120, pan: 0 });
                 voice(k, stage === 1 ? "touch1" : "high1");
-                log(stage === 1 ? `${e.name()}の服が破れ、下着姿になった！` : `${e.name()}は全裸にされてしまった！`);
+                log(stage === 1 ? `Quần áo của ${e.name()} rách toạc, chỉ còn lại mỗi đồ lót!` : `${e.name()} đã bị lột sạch trần trụi!`);
             }
             if (e._climaxPending) {
                 e._climaxPending = false;
                 $gameScreen.startFlash([255, 220, 240, 255], 60); voice(k, "climax");
                 AudioManager.playSe({ name: "Water1", volume: 80, pitch: 120, pan: 0 });
-                log(`${e.name()}は戦いの最中に絶頂してしまった！`);
+                log(`${e.name()} đã lên đỉnh ngay giữa trận chiến!`);
                 const bonus = 300 + 150 * Math.floor(e.mhp / 150);   // 絶頂勝ちのごほうび（2026-10-20 制作者＝案A）
-                $gameParty.gainGold(bonus); log(`絶頂勝ちボーナス！ ${bonus}G を手に入れた！`);
+                $gameParty.gainGold(bonus); log(`Thưởng thắng bằng khoái cảm! Nhận được ${bonus}G!`);
                 e.addState(e.deathStateId()); e.performCollapse();
             }
         }
@@ -100,7 +100,7 @@
     const _applyData = ConfigManager.applyData;
     ConfigManager.applyData = function(c) { _applyData.call(this, c); this.eroCutin = c.eroCutin === undefined ? true : !!c.eroCutin; };
     const _addGeneral = Window_Options.prototype.addGeneralOptions;
-    Window_Options.prototype.addGeneralOptions = function() { _addGeneral.call(this); this.addCommand("戦闘カットイン", "eroCutin"); };
+    Window_Options.prototype.addGeneralOptions = function() { _addGeneral.call(this); this.addCommand("Cut-in chiến đấu", "eroCutin"); };
     const _maxCmd = Scene_Options.prototype.maxCommands;
     Scene_Options.prototype.maxCommands = function() { return _maxCmd.call(this) + 1; };
     let cut = null;
@@ -160,7 +160,7 @@
             this._eroLast = p; const b = this._eroGauge.bitmap; b.clear();
             if (p >= 0) {
                 const x = 72, w = Graphics.width - 144;
-                b.fontSize = 18; b.textColor = "#ff8fc8"; b.drawText("快感", x - 60, 4, 56, 24, "right");
+                b.fontSize = 18; b.textColor = "#ff8fc8"; b.drawText("Khoái cảm", x - 60, 4, 56, 24, "right");
                 b.fillRect(x, 10, w, 14, "#301020"); b.gradientFillRect(x, 10, Math.floor(w * p / 100), 14, "#ff5fa8", "#ffc0e0");
             }
         }
